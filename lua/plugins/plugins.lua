@@ -27,10 +27,12 @@ return {
 
   -- Extras
   -- AI
+  { import = "lazyvim.plugins.extras.ai.supermaven" },
   { import = "lazyvim.plugins.extras.ai.copilot" },
 
   -- Lang
   { import = "lazyvim.plugins.extras.lang.typescript" },
+  { import = "lazyvim.plugins.extras.lang.tailwind" },
   { import = "lazyvim.plugins.extras.lang.docker" },
   { import = "lazyvim.plugins.extras.lang.go" },
   { import = "lazyvim.plugins.extras.lang.json" },
@@ -61,6 +63,10 @@ return {
   { import = "lazyvim.plugins.extras.editor.illuminate" },
   { import = "lazyvim.plugins.extras.editor.inc-rename" },
   { import = "lazyvim.plugins.extras.editor.leap" },
+  { import = "lazyvim.plugins.extras.editor.dial" },
+  { import = "lazyvim.plugins.extras.editor.dial" },
+  { import = "lazyvim.plugins.extras.editor.refactoring" },
+  { import = "lazyvim.plugins.extras.editor.outline" },
 
   -- Formatting
   { import = "lazyvim.plugins.extras.formatting.prettier" },
@@ -70,10 +76,17 @@ return {
   { import = "lazyvim.plugins.extras.util.gitui" },
   { import = "lazyvim.plugins.extras.util.mini-hipatterns" },
   { import = "lazyvim.plugins.extras.util.dot" },
+  { import = "lazyvim.plugins.extras.util.rest" },
 
   -- Lint
   { import = "lazyvim.plugins.extras.linting.eslint" },
 
   -- LSP
   { import = "lazyvim.plugins.extras.lsp.none-ls" },
+
+  -- Test
+  { import = "lazyvim.plugins.extras.test.core" },
+
+  -- UI
+  { import = "lazyvim.plugins.extras.ui.treesitter-context" },
 }
